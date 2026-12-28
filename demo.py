@@ -5,10 +5,7 @@ import gradio as gr
 
 # Docker uses http://api:8000
 # Running locally uses http://127.0.0.1:8000
-API_URL = os.getenv(
-    "API_URL",
-    "http://127.0.0.1:8000"
-).rstrip("/")
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000").rstrip("/")
 
 
 def predict_diabetes(
@@ -148,7 +145,7 @@ with gr.Blocks(title="Diabetes Prediction") as demo:
 
 if __name__ == "__main__":
     demo.launch(
-        server_name="0.0.0.0",
-        server_port=7860
-    )
+    server_name="0.0.0.0",
+    server_port=int(os.getenv("PORT", "7860"))
+)
 
