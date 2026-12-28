@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Diabetes Prediction Project
 
 This project trains supervised machine-learning classifiers using the supplied
@@ -102,3 +103,6 @@ POST `http://127.0.0.1:8000/predict`
 This project is for learning and software demonstration only. The dataset and
 model can contain bias and errors. Predictions are not medical advice, a
 diagnosis, or a substitute for a qualified healthcare professional.
+=======
+# diabetes-prediction
+>>>>>>> b9d56e2ef52f333a4f5361011c9588fea8ddc8b3
