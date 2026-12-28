@@ -1,0 +1,32 @@
+{
+    "target": "diabetes",
+    "best_model": "Gradient Boosting",
+    "features": [
+        "age",
+        "hypertension",
+        "heart_disease",
+        "bmi",
+        "HbA1c_level",
+        "blood_glucose_level",
+        "gender",
+        "smoking_history"
+    ],
+    "numeric_features": [
+        "age",
+        "hypertension",
+        "heart_disease",
+        "bmi",
+        "HbA1c_level",
+        "blood_glucose_level"
+    ],
+    "categorical_features": [
+        "gender",
+        "smoking_history"
+    ],
+    "threshold": 0.5,
+    "test_rows": 20000,
+    "target_meaning": {
+        "0": "No diabetes",
+        "1": "Diabetes"
+    }
+}

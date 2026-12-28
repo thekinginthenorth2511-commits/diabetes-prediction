@@ -1,0 +1,13 @@
+.venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+.vscode
+.pytest_cache
+.ipynb_checkpoints
+
+diabetes_prediction_dataset.csv
